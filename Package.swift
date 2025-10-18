@@ -19,7 +19,7 @@ let package = Package(
     ],
     dependencies: [
         // Dependency on the espeak Swift package
-        .package(url: "https://github.com/intrusive-memory/espeak-ng", branch: "main")
+        .package(url: "https://github.com/intrusive-memory/espeak", branch: "main")
     ],
     targets: [
         // System library target for espeak-ng

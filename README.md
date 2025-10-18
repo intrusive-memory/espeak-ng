@@ -40,7 +40,7 @@ Add EspeakNG to your Swift package dependencies in `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/yourusername/espeak-ng", from: "1.0.0")
+    .package(url: "https://github.com/intrusive-memory/espeak-ng", from: "1.0.0")
 ]
 ```
 
